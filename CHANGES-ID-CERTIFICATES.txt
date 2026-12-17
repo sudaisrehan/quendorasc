@@ -1,0 +1,53 @@
+QUENDORA - ID cards and certificates update
+============================================
+
+ID CARDS (Exams & Classes > ID Cards)
+- 5 designs now: Campus Blue, Spark Red, Leaf Green, Classic Teal, Modern Purple (new).
+- "Student cards" and "Teacher / staff cards" are separate tabs (student cards use class/roll/father,
+  teacher cards use Staff ID, subject, joining date). Colour, valid-till date and back text are editable.
+
+CERTIFICATES (Exams & Classes > Certificate Designs)
+- 5 designs now: Royal Blue & Gold, Crimson & Charcoal, Black Red & Gold, Ruby & Gold, Emerald & Gold (new).
+- Two tabs: "Student certificates" and "Teacher certificates".
+- Student types: Achievement, Appreciation, Merit, Excellence, Participation, Sports, Good Conduct,
+  Perfect Attendance, Birth, Character, School Leaving, Bonafide Student, Course Completion.
+- Teacher types: Experience, Service, Appreciation, Best Teacher, Character.
+- Choosing a type fills in ready-made wording. Type your own information in "Details" (what it is for)
+  and it is placed in the text through {details}. Every line stays editable; "Reset to ready-made wording" restores it.
+- Words that fill in by themselves:
+    students: {name} {class} {year} {school} {father} {dob} {roll} {details}
+    teachers: {name} {designation} {joined} {till} {years} {details} {school} {year}
+- Teacher Experience certificate: joining date comes from the teacher record; "Service till" = leaving date
+  (or the date you choose; empty = "to date"); "Post / designation" is typed by you (empty = subject + Teacher).
+  Teachers who have left are included in the list.
+- One certificate per person on its own page; choose one person or a whole class / all teachers.
+
+UPDATE STEPS (existing database)
+1. Replace the project files with this version. Nothing needs to be re-installed: the two new designs and the new
+   certificate types are added to the database automatically the first time the app (or the platform console) loads its templates.
+2. Refresh the browser with Ctrl+F5.
+New databases get everything from tools/install.php as usual.
+
+YOUR OWN TEMPLATES
+- Platform console > Templates > ID cards / Certificates > "My own design" lets you upload a picture
+  (from Canva, social media ...) and place the fields on it; it appears next to the built-in designs.
+
+FILES CHANGED
+js/app/modules-cards.js, css/app/31-cards-certs.css, js/admin/admin-templates.js, includes/templates.php
+
+UPDATE 2 - page layout
+- ID Cards and Certificate Designs both start with "1 · Who", then "2 · Design" (certificates: "3 · Type and wording").
+- Who: "Whole class" (or All teachers) / "Only one student" (or Only one teacher) - choose the person from the list; each gets a separate card / certificate.
+- Certificate type is typed by hand (suggestions appear; any name works, e.g. Birth, Experience, Sports). Known names fill in ready-made wording.
+
+UPDATE 3 - print only the new people
+- ID Cards and Certificate Designs now have three choices under "Who": Whole class / All teachers, "Only new ... (not printed yet)", and Only one student / teacher.
+- The app remembers every ID card (per student/teacher) and every certificate (per person AND certificate type) that it prints.
+  Start of session: print the whole class. Mid-session: choose "Only new students (not printed yet)" - only the people not printed before are listed and printed.
+- Class / section filters still work together with "only new".
+- "Start a new session (forget printed record)" makes everybody count as new again.
+- File changed: js/app/modules-cards.js
+
+UPDATE 4 - browser kept the old screens
+- app.php: new ?v= number for modules-cards.js, templates-dyn.js and 31-cards-certs.css, and .htaccess no longer lets the browser keep js/css for 7 days
+  (the old files were being served from the browser cache, so the new "Only one student / Only one teacher" and "Only new" buttons did not appear).

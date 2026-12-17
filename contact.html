@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.google.com https://maps.google.com https://www.youtube-nocookie.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a1d">
+  <meta name="description" content="Talk to us about registering, pricing, setup or support. We reply the same day.">
+  <title>Contact</title>
+  <link rel="stylesheet" href="css/shared/base.css?v=20261110">
+  <link rel="stylesheet" href="css/shared/header.css?v=20261110">
+  <link rel="stylesheet" href="css/shared/sections.css?v=20261110">
+  <link rel="stylesheet" href="css/shared/footer.css?v=20261110">
+  <link rel="stylesheet" href="css/components/blocks.css?v=20261111">
+  <link rel="stylesheet" href="css/pages/contact.css?v=20261110">
+</head>
+<body>
+  <div class="landing site-page" id="landing">
+    <div id="siteHeader"></div>
+    <main class="sp-main">
+      <section class="sp-hero">
+        <span class="lp-badge">We reply the same day</span>
+        <h1>Let's talk about <em>your school</em></h1>
+        <p>Questions about pricing, a demo, moving your data or a custom feature? Send us a message.</p>
+      </section>
+      <section class="lp-section sp-section">
+        <div class="sp-contact-grid">
+          <div class="sp-infos" data-site="contact-cards"></div>
+          <form class="sp-form lp-reveal" id="contactForm" novalidate>
+            <h3>Send us a message</h3>
+            <p>Leave a phone number or an email so we can reply.</p>
+            <div class="row"><label>Your name *<input name="name" required maxlength="120" autocomplete="name"></label><label>Phone / WhatsApp<span class="bk-phone"><select name="country" aria-label="Country code"><option value="+92" selected>Pakistan (+92)</option><option value="+93">Afghanistan (+93)</option><option value="+880">Bangladesh (+880)</option><option value="+91">India (+91)</option><option value="+966">Saudi Arabia (+966)</option><option value="+971">United Arab Emirates (+971)</option><option value="+974">Qatar (+974)</option><option value="+965">Kuwait (+965)</option><option value="+968">Oman (+968)</option><option value="+973">Bahrain (+973)</option><option value="+44">United Kingdom (+44)</option><option value="+1">USA / Canada (+1)</option><option value="+61">Australia (+61)</option><option value="+90">Turkey (+90)</option><option value="+60">Malaysia (+60)</option><option value="+977">Nepal (+977)</option><option value="+94">Sri Lanka (+94)</option><option value="+98">Iran (+98)</option><option value="+964">Iraq (+964)</option><option value="+20">Egypt (+20)</option><option value="+234">Nigeria (+234)</option><option value="+254">Kenya (+254)</option><option value="+27">South Africa (+27)</option><option value="+62">Indonesia (+62)</option><option value="+49">Germany (+49)</option></select><input name="phone" maxlength="40" inputmode="tel" autocomplete="tel-national" placeholder="3xx xxxxxxx"></span></label></div>
+            <div class="row"><label>Email<input name="email" type="email" maxlength="160" autocomplete="email"></label><label>School name<input name="school" maxlength="160"></label></div>
+            <div class="row"><label>Students (approx.)<input name="strength" maxlength="12" inputmode="numeric" placeholder="e.g. 400"></label><label>Your role<input name="role" maxlength="60" placeholder="Principal, owner, accountant…" autocomplete="organization-title"></label></div>
+            <label>What is this about?<select name="topic"><option>General question</option><option>Pricing</option><option>Registration help</option><option>Demo request</option><option>Careers</option><option>Review</option><option>Setup service</option><option>Custom module</option><option>Support</option></select></label>
+            <label>Message *<textarea name="message" required maxlength="3000" placeholder="Tell us a little about your school and what you need"></textarea></label>
+            <button class="lp-btn primary" type="submit">Send message</button>
+            <div class="sp-status" id="cfStatus" role="status" aria-live="polite"></div>
+            <p class="sp-alt">Prefer chat? <a id="cfWhatsapp" href="#" target="_blank" rel="noopener">Message us on WhatsApp</a></p>
+          </form>
+        </div>
+      </section>
+
+    </main>
+    <div id="siteFooter"></div>
+  </div>
+  <script src="js/shared/site-config.js?v=20261110"></script>
+  <script src="js/shared/platform-config.js?v=20261111"></script>
+  <script src="js/shared/site-core.js?v=20261110"></script>
+  <script src="js/shared/site-header.js?v=20261110"></script>
+  <script src="js/shared/site-footer.js?v=20261110"></script>
+  <script src="js/blocks/stats.js?v=20261111"></script>
+  <script src="js/blocks/contact-cards.js?v=20261110"></script>
+  <script src="js/shared/reveal.js?v=20261110"></script>
+  <script src="js/pages/contact-form.js?v=20261110"></script>
+</body>
+</html>

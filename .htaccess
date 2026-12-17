@@ -1,0 +1,39 @@
+# QUENDORA - Apache / LiteSpeed settings (works on Hostinger shared hosting)
+# Only simple, widely supported directives are used so the server never answers "500 Internal Server Error" because of this file.
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# HTTPS only (not for a test copy on your own computer)
+RewriteCond %{REMOTE_ADDR} !^(127\.0\.0\.1|::1)$
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# internal folders, hidden files and private settings are never served
+RewriteRule ^(includes|tools|tests|database|backup|api)/ - [F,L]
+RewriteRule (^|/)\.(?!well-known) - [F,L]
+RewriteRule ^(config|config\.local|educore-secrets)\.php$ - [F,L]
+</IfModule>
+
+<FilesMatch "\.(sql|md|log|sqlite|bak|rar|zip|gz|env|ini|example)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# Security headers for the static pages. (api.php and app.php send their own headers from PHP.)
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "DENY"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+<FilesMatch "\.html$">
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.google.com https://maps.google.com https://www.youtube-nocookie.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+</FilesMatch>
+<FilesMatch "\.(css|js)$">
+Header set Cache-Control "public, max-age=0, must-revalidate"
+</FilesMatch>
+</IfModule>

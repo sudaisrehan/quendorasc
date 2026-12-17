@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.google.com https://maps.google.com https://www.youtube-nocookie.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="description" content="School management dashboard for students, fees, attendance, teachers and academic records.">
+  <title>QUENDORA — School Management for every school</title>
+  <link rel="stylesheet" href="css/components/form-reset.css?v=20261110">
+  <link rel="stylesheet" href="css/shared/base.css?v=20261110">
+  <link rel="stylesheet" href="css/shared/header.css?v=20261110">
+  <link rel="stylesheet" href="css/shared/sections.css?v=20261110">
+  <link rel="stylesheet" href="css/shared/footer.css?v=20261110">
+  <link rel="stylesheet" href="css/components/blocks.css?v=20261111">
+  <link rel="stylesheet" href="css/components/scene-3d.css?v=20261110">
+  <link rel="stylesheet" href="css/components/auth-modal.css?v=20261119">
+  <link rel="stylesheet" href="css/components/password-eye.css?v=20261110">
+  <link rel="stylesheet" href="css/components/faq.css?v=20261110">
+  <link rel="stylesheet" href="css/pages/index.css?v=20261110">
+  <script src="js/shared/boot-redirect.js?v=20261204"></script>
+  <script src="js/shared/multi-page-links.js?v=20261110"></script>
+</head>
+<body>
+  <div class="landing" id="landing">
+    <canvas id="lpParticles" aria-hidden="true"></canvas>
+    <div id="siteHeader"></div>
+
+    <section class="lp-hero" id="top">
+      <div class="lp-copy">
+        <span class="lp-badge">Register once · then a small monthly fee</span>
+        <h1>One smart platform for <em>every school</em></h1>
+        <p>Admissions, fees, attendance, exams, timetables, parent portal and more. Every school gets its own private space and its own login — your data is never shared with another school.</p>
+        <div class="lp-cta">
+          <button class="lp-btn primary big" data-auth="signup" type="button">Register your school →</button>
+          <button class="lp-btn outline big" data-auth="login" type="button">Log in to my school</button>
+        </div>
+        <ul class="lp-points"><li>Separate data for each school</li><li>School name on every print-out</li><li>Parent &amp; student portal</li><li>Works on phone, tablet and PC</li></ul>
+      </div>
+      <div class="lp-stage" id="lpStage" aria-hidden="true">
+        <i class="lp-sun"></i>
+        <div class="lp-persp"><div class="lp-tilt" id="lpTilt"><div class="lp-world" id="lpWorld"></div></div></div>
+        <div class="lp-founder" id="lpFounder"><i class="lp-fd-glow"></i><div class="lp-fd-spin"><div class="lp-fd-layers"><img class="lp-fd-back" src="img/founder-3d.webp" alt="" style="transform:translateZ(-2.2px)"><img class="lp-fd-back" src="img/founder-3d.webp" alt="" style="transform:translateZ(-4.4px)"><img class="lp-fd-back" src="img/founder-3d.webp" alt="" style="transform:translateZ(-6.6px)"><img class="lp-fd-back" src="img/founder-3d.webp" alt="" style="transform:translateZ(-8.8px)"><img class="lp-fd-back" src="img/founder-3d.webp" alt="" style="transform:translateZ(-11.0px)"><img class="lp-fd-back" src="img/founder-3d.webp" alt="" style="transform:translateZ(-13.2px)"><img class="lp-fd-back" src="img/founder-3d.webp" alt="" style="transform:translateZ(-15.4px)"><img class="lp-fd-back" src="img/founder-3d.webp" alt="" style="transform:translateZ(-17.6px)"><img class="lp-fd-front" src="img/founder-3d.webp" alt="" width="1915" height="1584" decoding="async"></div></div><i class="lp-fd-shadow"></i></div>
+        <div class="lp-floaty f1"><svg viewBox="0 0 120 90"><path d="M60 8 6 34l54 26 54-26L60 8Z" fill="#1f2937"/><path d="M60 8 6 34l54 26V8Z" fill="#374151"/><path d="M28 48v22c18 14 46 14 64 0V48L60 62 28 48Z" fill="#111827"/><path d="M104 38v34" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/><circle cx="104" cy="76" r="6" fill="#fbbf24"/></svg></div>
+        <div class="lp-floaty f2"><svg viewBox="0 0 110 100"><rect x="10" y="64" width="90" height="22" rx="4" fill="#ef4444"/><rect x="16" y="42" width="80" height="22" rx="4" fill="#3b82f6"/><rect x="22" y="20" width="68" height="22" rx="4" fill="#22c55e"/><rect x="10" y="64" width="90" height="6" fill="rgba(255,255,255,.35)"/><rect x="16" y="42" width="80" height="6" fill="rgba(255,255,255,.35)"/><rect x="22" y="20" width="68" height="6" fill="rgba(255,255,255,.35)"/></svg></div>
+        <div class="lp-floaty f3"><svg viewBox="0 0 70 140"><path d="M25 8h20l4 14H21l4-14Z" fill="#f472b6"/><rect x="21" y="22" width="28" height="82" fill="#fbbf24"/><rect x="21" y="22" width="9" height="82" fill="#f59e0b"/><path d="M21 104h28l-14 30-14-30Z" fill="#fde68a"/><path d="M31 126h8l-4 8-4-8Z" fill="#1f2937"/></svg></div>
+        <div class="lp-floaty f4"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#2563eb"/><path d="M26 32c10-8 20-4 22 6s-8 12-6 22-14 8-18-4-6-16 2-24Zm34 6c8-4 16 2 14 12s-12 6-16 16-10 0-8-12 4-12 10-16Z" fill="#22c55e"/><ellipse cx="38" cy="30" rx="16" ry="9" fill="rgba(255,255,255,.25)"/><path d="M12 62c24 14 52 14 76 0" stroke="rgba(255,255,255,.35)" fill="none" stroke-width="2"/></svg></div>
+        <div class="lp-chip c1">✓ <b>Fees</b> collected today</div>
+        <div class="lp-chip c2">📈 <b>96%</b> attendance</div>
+        <div class="lp-chip c3">🎓 <b>A+</b> results published</div>
+      </div>
+    </section>
+
+    <section class="lp-section" id="features">
+      <h2 class="lp-reveal">Everything a school needs, in one place</h2>
+      <p class="lead lp-reveal">Start with the basics and switch on more as your school grows.</p>
+      <div class="lp-grid" data-site="features" data-limit="6"></div>
+      <p class="sp-more lp-reveal"><a class="lp-btn outline" href="features.html">See all features →</a></p>
+    </section>
+
+    <section class="lp-section" id="numbers"><div class="bk-stats" data-site="stats"></div></section>
+
+    <section class="lp-section" id="ai">
+      <div class="hm-split">
+        <div>
+          <span class="lp-badge">Ask your school anything</span>
+          <h2 class="lp-reveal" style="margin-top:14px">An assistant that reads your school's own data</h2>
+          <p class="lead lp-reveal">Instead of hunting through reports, ask a question in plain words and get the answer — then act on it the same day.</p>
+          <ul class="hm-list lp-reveal"><li><b>Smart summaries</b> — attendance, fees and results read together on one screen.</li><li><b>Ready answers</b> — “Who has unpaid fees this month?” or “Which class was absent most?”</li><li><b>Pre-filled forms</b> — it opens the right form and fills it in; you press save.</li><li><b>Faster decisions</b> — the numbers are ready when the meeting starts.</li></ul>
+        </div>
+        <div class="hm-panel lp-reveal" aria-hidden="true">
+          <div class="hm-kpis"><div class="hm-kpi"><small>Students present</small><strong>94%</strong><em>▲ this week</em></div><div class="hm-kpi"><small>Fees collected</small><strong>72%</strong><em>of this month</em></div></div>
+          <div class="hm-bars"><i style="--h:55%"></i><i style="--h:72%"></i><i style="--h:48%"></i><i style="--h:88%"></i><i style="--h:66%"></i><i style="--h:94%"></i><i style="--h:78%"></i></div>
+          <p class="hm-note">Sample figures to show the layout — your own numbers appear once you add your school.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp-section" id="ecosystem">
+      <h2 class="lp-reveal">One platform. Every school workflow.</h2>
+      <p class="lead lp-reveal">Every module reads from the same school record, so you never type a student twice.</p>
+      <div class="hm-eco lp-reveal"><div class="hm-eco-core">QUENDORA<small>one private school record</small></div>
+        <span class="n">Students</span><span class="n">Admissions</span><span class="n">Attendance</span><span class="n">Fees &amp; challans</span><span class="n">Exams &amp; results</span><span class="n">Timetable</span><span class="n">Lesson plans</span><span class="n">ID cards &amp; slips</span><span class="n">Library</span><span class="n">Transport</span><span class="n">Hostel</span><span class="n">Inventory</span><span class="n">Accounts</span><span class="n">Payroll</span><span class="n">Parent portal</span><span class="n">AI assistant</span></div>
+    </section>
+
+    <section class="lp-section" id="why">
+      <h2 class="lp-reveal">Why schools choose <span data-text="brand.name">QUENDORA</span></h2>
+      <p class="lead lp-reveal">Built to be simple on a busy fee-counter day and safe the other 364.</p>
+      <div class="hm-grid3">
+        <div class="lp-card lp-reveal"><div class="ic">⚿</div><h3>Private by design</h3><p>Every school has its own space and login. Page permissions decide who sees fees, results and records.</p></div>
+        <div class="lp-card lp-reveal"><div class="ic">⚡</div><h3>Quick to use</h3><p>Runs in the browser — nothing to install. Add students and start collecting fees the same day.</p></div>
+        <div class="lp-card lp-reveal"><div class="ic">☎</div><h3>Real support</h3><p>Setup help, staff training and answers by phone and WhatsApp.</p></div>
+        <div class="lp-card lp-reveal"><div class="ic">▦</div><h3>Many campuses</h3><p>Group classes into campuses and see each one's students, attendance and fees side by side.</p></div>
+        <div class="lp-card lp-reveal"><div class="ic">☺</div><h3>Phone-friendly</h3><p>Parents and students log in from any phone to see attendance, fees, results and notices.</p></div>
+        <div class="lp-card lp-reveal"><div class="ic">☁</div><h3>Safe backups</h3><p>Daily dated backups, and a download of your own data whenever you want it.</p></div>
+        <div class="lp-card lp-reveal"><div class="ic">₨</div><h3>Packages for every size</h3><p>A simple monthly package that matches your number of students, from PKR 1,000.</p></div>
+        <div class="lp-card lp-reveal"><div class="ic">⇪</div><h3>Grows with you</h3><p>Start with admissions and fees; switch on exams, hostel, transport and more when you need them.</p></div>
+      </div>
+    </section>
+
+    <section class="lp-section" id="campuses">
+      <div class="hm-split">
+        <div class="hm-panel lp-reveal" aria-hidden="true"><div class="hm-campus"><div>Main campus <small>● live</small></div><div>Girls wing <small>● live</small></div><div>Primary block <small>● live</small></div></div><p class="hm-note">Example of the campus overview inside the app.</p></div>
+        <div>
+          <span class="lp-badge">Multi-campus</span>
+          <h2 class="lp-reveal" style="margin-top:14px">One platform for every campus</h2>
+          <p class="lead lp-reveal">Name your campuses, give each one its classes, and compare students, today's attendance and fees collected in one view.</p>
+          <ul class="hm-list lp-reveal"><li>One student record, whichever campus the class sits in</li><li>Fees and attendance totalled per campus and for the whole group</li><li>Printouts keep your school's name</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp-section" id="screens"><h2 class="lp-reveal">See the software, not a brochure</h2><p class="lead lp-reveal">Real screens from the running product.</p><div data-site="screens"></div><p class="lp-reveal" style="text-align:center;margin-top:26px"><a class="lp-btn outline" href="demo.html">Open the live tour →</a></p></section>
+
+    <section class="lp-section" id="reviews"><h2 class="lp-reveal">What school leaders say</h2><p class="lead lp-reveal">Written and video reviews from principals and owners.</p><div data-site="reviews" data-slider data-hide-empty></div><p class="lp-reveal" style="text-align:center;margin-top:18px"><a class="lp-btn outline" href="reviews.html">All reviews →</a></p></section>
+
+    <section class="lp-section" id="explore">
+      <h2 class="lp-reveal">Take a closer look</h2>
+      <p class="lead lp-reveal">Each part of the website has its own page — pick what you want to know.</p>
+      <div class="sp-explore">
+        <a class="sp-link-card lp-reveal" href="demo.html"><span class="ic">▶</span><h3>See it live</h3><p>Click through the real dashboard, fees, attendance, result cards and role permissions.</p><b>Open the live tour →</b></a>
+        <a class="sp-link-card lp-reveal" href="how-it-works.html"><span class="ic">✦</span><h3>How it works</h3><p>Create your school, add your people and run everything from one place — in minutes.</p><b>See the steps →</b></a>
+        <a class="sp-link-card lp-reveal" href="pricing.html"><span class="ic">₨</span><h3>Pricing</h3><p>One-time registration, then a monthly fee — <span data-site="price-from"></span>. One price per school.</p><b>View plans →</b></a>
+        <a class="sp-link-card lp-reveal" href="services.html"><span class="ic">⚙</span><h3>Services</h3><p>Setup, data migration, staff training, hosting, backups and support.</p><b>Our services →</b></a>
+        <a class="sp-link-card lp-reveal" href="about.html"><span class="ic">☺</span><h3>About us</h3><p>Who builds <span data-text="brand.name">QUENDORA</span> and what we promise every school.</p><b>Meet the team →</b></a>
+        <a class="sp-link-card lp-reveal" href="blog.html"><span class="ic">✍</span><h3>Blog</h3><p>Practical articles on fees, attendance, results and running a calmer school.</p><b>Read the blog →</b></a>
+        <a class="sp-link-card lp-reveal" href="reviews.html"><span class="ic">★</span><h3>Reviews</h3><p>Written and video reviews from principals and school owners.</p><b>See reviews →</b></a>
+        <a class="sp-link-card lp-reveal" href="contact.html"><span class="ic">✉</span><h3>Contact</h3><p>Questions, a demo or help moving your data? We reply the same day.</p><b>Get in touch →</b></a>
+      </div>
+    </section>
+
+    <section class="lp-section" id="latest"><h2 class="lp-reveal">From the blog</h2><p class="lead lp-reveal">Short, practical reading for school owners.</p><div class="bk-grid" data-site="latest-posts" data-limit="3"></div></section>
+
+    <section class="lp-section" id="faq"><h2 class="lp-reveal">Questions school owners ask</h2><p class="lead lp-reveal">More answers on the <a href="pricing.html" style="color:#fbbf24;font-weight:700">pricing page</a>.</p><div class="sp-faqs" data-site="faqs"></div></section>
+
+    <section class="lp-band lp-reveal">
+      <h2>Try QUENDORA free for 3 days</h2>
+      <p>Full access to every module. Your data stays private to your school.</p>
+      <button class="lp-btn primary big" data-auth="signup" type="button">Register your school</button>
+    </section>
+    <div id="siteFooter"></div>
+  </div>
+
+  <div class="auth-modal" id="authModal" aria-hidden="true">
+    <div class="auth-card" role="dialog" aria-modal="true">
+      <button class="auth-x" id="authClose" type="button" aria-label="Close">×</button>
+
+      <section class="auth-pane" data-pane="login">
+        <div class="auth-mode" role="tablist" aria-label="Log in or register"><button type="button" role="tab" data-auth="login" class="on">Log in</button><button type="button" role="tab" data-auth="signup" class="">Register</button></div>
+        <h2>Welcome back</h2>
+        <p>Log in to your school. Parents and students use the school code too.</p>
+        <div class="auth-notice" id="authNotice" hidden></div>
+        <div class="auth-tabs" id="loginTabs"><button type="button" class="active" data-role="staff">Owner / Staff</button><button type="button" data-role="parent">Parent</button><button type="button" data-role="student">Student</button></div>
+        <form id="loginForm" autocomplete="off">
+          <div class="auth-known" id="lgKnown" hidden><div><span>Signing in to</span><b id="lgKnownCode"></b></div><button type="button" id="lgChange">Change school</button></div>
+          <label class="auth-field" id="lgCodeField"><span>School code</span><input id="lgCode" placeholder="e.g. bright-star-k7q" autocapitalize="none" spellcheck="false"><small>Given when your school was created. It is also shown inside the app.</small></label>
+          <label class="auth-field"><span id="lgUserLabel">Username</span><input id="lgUser" required autocomplete="username" autocapitalize="none"></label>
+          <label class="auth-field"><span id="lgPassLabel">Password / PIN</span><input id="lgPass" type="password" required autocomplete="current-password"></label>
+          <div class="auth-forgot" id="lgForgotRow"><button type="button" id="lgForgot" data-auth="forgot">Forgot password?</button></div>
+          <div class="auth-error" id="lgError" role="alert"></div>
+          <button class="auth-submit" type="submit">Log in</button>
+        </form>
+        <div class="auth-pricing" id="lgPricing"></div>
+      </section>
+
+      <section class="auth-pane" data-pane="signup" hidden>
+        <div class="auth-mode" role="tablist" aria-label="Log in or register"><button type="button" role="tab" data-auth="login" class="">Log in</button><button type="button" role="tab" data-auth="signup" class="on">Register</button></div>
+        <h2>Register your school</h2>
+        <p>Registration is a <b>one-time fee, valid for life</b>. Pay, enter the transaction ID, and we activate your school — usually the same day. After that you pay a small monthly fee.</p>
+        <form id="signupForm" autocomplete="off">
+          <label class="auth-field"><span>School name *</span><input id="suSchool" required maxlength="120"></label>
+          <div class="auth-grid">
+            <label class="auth-field"><span>City</span><input id="suCity" maxlength="80"></label>
+            <label class="auth-field"><span>Principal / owner name *</span><input id="suOwner" required maxlength="80"></label>
+            <label class="auth-field"><span>Email *</span><input id="suEmail" type="email" required maxlength="160"></label>
+            <label class="auth-field"><span>Phone / WhatsApp *</span><input id="suPhone" required inputmode="tel" maxlength="30"></label>
+            <label class="auth-field"><span>Username *</span><input id="suUser" required maxlength="30" autocapitalize="none"></label>
+            <label class="auth-field"><span>Password *</span><input id="suPass" type="password" required minlength="6" maxlength="64" autocomplete="new-password"></label>
+            <label class="auth-field wide"><span>Confirm password *</span><input id="suPass2" type="password" required minlength="6" maxlength="64" autocomplete="new-password"></label>
+            <label class="auth-field wide"><span>Discount code (if you have one)</span><input id="suPromo" maxlength="30" autocapitalize="characters" spellcheck="false" placeholder="e.g. SR-AB12"><small class="promo-msg" id="suPromoMsg"></small></label>
+          </div>
+          <div class="pay-box" id="suPay"><p class="pay-note">Loading prices…</p></div>
+          <div class="auth-error" id="suError" role="alert"></div>
+          <button class="auth-submit" type="submit">Submit payment &amp; register</button>
+        </form>
+      </section>
+
+      <section class="auth-pane" data-pane="forgot" hidden>
+        <h2>Forgot your password?</h2>
+        <p>Enter the mobile number your school was registered with. We send a 6-digit code to that number on WhatsApp. Only a number that is registered can get a code, and a number can ask for 3 codes only — after that it is blocked and you must contact our support team or management team. Then you can set a new password and open your school.</p>
+        <form id="forgotForm" autocomplete="off">
+          <label class="auth-field" id="fgCodeField"><span>School code <em>(optional)</em></span><input id="fgCode" placeholder="e.g. bright-star-k7q" autocapitalize="none" spellcheck="false"><small>Only needed if the same number is used by more than one school.</small></label>
+          <label class="auth-field"><span>Registered mobile number *</span><input id="fgPhone" type="tel" required inputmode="tel" maxlength="30" autocomplete="tel" placeholder="03XX XXXXXXX"></label>
+          <div class="auth-error" id="fgError" role="alert"></div>
+          <button class="auth-submit" type="submit">Send me the code</button>
+        </form>
+        <p class="auth-switch"><button type="button" data-auth="login">← Back to log in</button></p>
+      </section>
+
+      <section class="auth-pane" data-pane="reset" hidden>
+        <h2>Enter the code</h2>
+        <p id="rsText"></p>
+        <form id="resetForm" autocomplete="off">
+          <label class="auth-field"><span>6-digit code *</span><input id="rsOtp" class="otp-input" required inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" placeholder="••••••"></label>
+          <div class="auth-grid">
+            <label class="auth-field wide"><span>New password *</span><input id="rsPass" type="password" required minlength="6" maxlength="64" autocomplete="new-password"></label>
+            <label class="auth-field wide"><span>Confirm new password *</span><input id="rsPass2" type="password" required minlength="6" maxlength="64" autocomplete="new-password"></label>
+          </div>
+          <div class="auth-error" id="rsError" role="alert"></div>
+          <button class="auth-submit" type="submit">Save password &amp; open my school</button>
+        </form>
+        <p class="auth-switch"><button type="button" id="rsResend" disabled>Send the code again</button> · <button type="button" id="rsBack">Wrong number?</button></p>
+      </section>
+
+      <section class="auth-pane" data-pane="pay" hidden>
+        <h2 id="pyTitle">Pay your fee</h2>
+        <p id="pyText"></p>
+        <form id="payForm" autocomplete="off">
+          <div class="pay-box" id="pyBox"></div>
+          <div class="auth-error" id="pyError" role="alert"></div>
+          <button class="auth-submit amber" id="pySubmit" type="submit">Send payment for verification</button>
+        </form>
+        <p class="auth-switch"><button type="button" data-auth="login">← Back to log in</button></p>
+      </section>
+
+      <section class="auth-pane auth-done" data-pane="paid" hidden>
+        <div class="tick">✓</div>
+        <h2>Payment received</h2>
+        <p id="paidText"></p>
+        <div class="auth-code" id="paidCodeBox"><span>Your school code</span><strong id="paidCode"></strong></div>
+        <p>We will verify the payment and activate your school — usually the same day. Then log in with your school code, username and password.</p>
+        <a class="auth-submit wa" id="paidWa" target="_blank" rel="noopener">💬 Send the payment screenshot on WhatsApp</a>
+        <button class="auth-submit ghost" id="paidClose" type="button">Close</button>
+      </section>
+
+      <section class="auth-pane auth-done" data-pane="done" hidden>
+        <div class="tick">✓</div>
+        <h2>Your school is ready!</h2>
+        <p id="doneText"></p>
+        <div class="auth-code"><span>Your school code</span><strong id="doneCode"></strong></div>
+        <p>Keep this code safe — staff, parents and students need it to log in. You can find it again inside the app.</p>
+        <button class="auth-submit" id="doneOpen" type="button">Open my school →</button>
+      </section>
+    </div>
+  </div>
+
+  <script src="js/shared/site-config.js?v=20261110"></script>
+  <script src="js/shared/platform-config.js?v=20261216"></script>
+  <script src="js/shared/eye.js?v=20261110"></script>
+  <script src="js/shared/site-core.js?v=20261110"></script>
+  <script src="js/shared/site-header.js?v=20261110"></script>
+  <script src="js/shared/site-footer.js?v=20261110"></script>
+  <script src="js/blocks/stats.js?v=20261111"></script>
+  <script src="js/blocks/features.js?v=20261110"></script>
+  <script src="js/blocks/price-from.js?v=20261110"></script>
+  <script src="js/blocks/blog.js?v=20261111"></script>
+  <script src="js/blocks/reviews.js?v=20261111"></script>
+  <script src="js/blocks/screens.js?v=20261111"></script>
+  <script src="js/blocks/faqs.js?v=20261111"></script>
+  <script src="js/shared/reveal.js?v=20261110"></script>
+  <script src="js/shared/auth-common.js?v=20261110"></script>
+  <script src="js/pages/index-scene.js?v=20261110"></script>
+  <script src="js/pages/index-particles.js?v=20261110"></script>
+  <script src="js/pages/index-effects.js?v=20261110"></script>
+  <script src="js/pages/index-auth.js?v=20261119"></script>
+</body>
+</html>

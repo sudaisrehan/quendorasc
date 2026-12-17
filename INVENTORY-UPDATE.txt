@@ -1,0 +1,16 @@
+INVENTORY UPDATE
+================
+Open the app -> Inventory. It now has 3 tabs:
+
+1. Stock               - the old stock list (unchanged)
+2. Expense categories  - make categories (Rent, Refreshment, Electricity, Sanitary,
+                         Maintenance Work, ...) and give each one OPTIONS
+                         (Electricity: Bill, Bulb, Wire ...). Create unlimited categories.
+                         "Add starter categories" loads the ones from your notebook.
+                         "+ Add expense" records money spent (category -> option, amount, date, note).
+3. Shares & balance    - Income, Expenses and Remaining Balance (R.B) for the month,
+                         plus partners (name, address, phone, share %), e.g. A 50% / B 25% / C 25%.
+                         Each partner's amount = R.B x share %. Print button included.
+
+Income = fees + fines + other income (Accounts). Expenses = salaries + Accounts expenses + these inventory expenses.
+After copying the files press Ctrl+F5 in the browser.

@@ -1,0 +1,34 @@
+# QUENDORA — nginx example (adjust server_name, certificate paths and the php-fpm socket)
+server {
+    listen 80;
+    server_name school.example.com;
+    return 301 https://$host$request_uri;
+}
+server {
+    listen 443 ssl http2;
+    server_name school.example.com;
+    ssl_certificate     /etc/letsencrypt/live/school.example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/school.example.com/privkey.pem;
+    root /var/www/educore;          # the secrets file and backups live OUTSIDE this folder
+    index index.html;
+    client_max_body_size 45m;       # backup restore uploads
+    server_tokens off;
+
+    add_header X-Content-Type-Options nosniff always;
+    add_header X-Frame-Options DENY always;
+    add_header Referrer-Policy strict-origin-when-cross-origin always;
+    add_header Permissions-Policy "camera=(), microphone=(), payment=(), geolocation=(self)" always;
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    add_header Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.google.com https://maps.google.com https://www.youtube-nocookie.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'" always;
+
+    location ~ ^/(includes|tools|tests|database|backup|api)/ { deny all; }
+    location ~ /\.(?!well-known) { deny all; }
+    location ~* ^/(config|config\.local|educore-secrets)\.php$ { deny all; }
+    location ~* \.(sql|md|log|sqlite|bak|rar|zip|gz|env|ini|example)$ { deny all; }
+    location ^~ /uploads/ { location ~ \.php$ { deny all; } }
+
+    location = /api.php { include fastcgi_params; fastcgi_param SCRIPT_FILENAME $document_root/api.php; fastcgi_pass unix:/run/php/php-fpm.sock; }
+    location = /app.php { include fastcgi_params; fastcgi_param SCRIPT_FILENAME $document_root/app.php; fastcgi_pass unix:/run/php/php-fpm.sock; }
+    location ~ \.php$ { return 404; }   # no other PHP file is a public entry point
+    location / { try_files $uri $uri/ =404; }
+}
