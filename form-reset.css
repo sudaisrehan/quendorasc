@@ -1,0 +1,5 @@
+/* QUENDORA — basic form / box-sizing reset for the home page (index.html), taken from the app's base styles. */
+* { box-sizing: border-box; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid rgba(15, 118, 110, .22); outline-offset: 2px; }

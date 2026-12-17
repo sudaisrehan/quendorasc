@@ -1,0 +1,49 @@
+/* QUENDORA — Pricing page (pricing.html): plan cards, price tiles, offer line. */
+/* pricing tiles (pricing page) + pricing strip in the login window */
+.sp-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; max-width: 900px; margin: 22px auto 34px; }
+.sp-tile { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 22px 16px; text-align: center; text-decoration: none; color: #fff; border-radius: 18px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); transition: transform .2s, border-color .2s, box-shadow .2s; }
+.sp-tile:hover { transform: translateY(-5px); border-color: #fbbf24; box-shadow: 0 16px 36px rgba(0,0,0,.35); }
+.sp-tile.offer { border-color: rgba(251,191,36,.6); background: linear-gradient(160deg, rgba(251,191,36,.16), rgba(255,255,255,.04)); }
+.sp-tile.hot { border-color: rgba(94,234,212,.7); background: linear-gradient(160deg, rgba(94,234,212,.18), rgba(255,255,255,.04)); }
+.sp-tile-tag { font-size: 12px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; color: #fbbf24; }
+.sp-tile.hot .sp-tile-tag { color: #5eead4; }
+.sp-tile strong { font: 800 30px/1.1 Manrope, Inter, sans-serif; }
+.sp-tile em { font-style: normal; color: #a9c9c5; font-size: 14px; }
+.sp-tile small { color: #7fa8a3; font-size: 12px; }
+.sp-tile b { margin-top: 10px; padding: 8px 14px; border-radius: 999px; background: #f59e0b; color: #1a1205; font-size: 13px; }
+.sp-tile.hot b { background: #5eead4; }
+/* pricing */
+.sp-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 22px; max-width: 1120px; margin: 0 auto; align-items: stretch; }
+.sp-plan { position: relative; display: flex; flex-direction: column; padding: 34px 28px 28px; border-radius: 26px; border: 1px solid rgba(255,255,255,.12); background: linear-gradient(165deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); }
+.sp-plan.hot { border-color: rgba(251,191,36,.7); background: linear-gradient(165deg, rgba(245,158,11,.16), rgba(255,255,255,.03)); box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 0 0 1px rgba(251,191,36,.25); transform: translateY(-8px); }
+.sp-plan:target { outline: 3px solid rgba(94,234,212,.7); outline-offset: 4px; }
+.sp-ribbon { position: absolute; top: -13px; left: 28px; padding: 5px 14px; border-radius: 999px; background: linear-gradient(135deg, #f59e0b, #f97316); color: #1a1202; font: 800 11px Inter, sans-serif; letter-spacing: .4px; text-transform: uppercase; }
+.sp-plan h3 { margin: 0; color: #fff; font: 800 22px Manrope, sans-serif; }
+.sp-blurb { min-height: 42px; margin: 6px 0 16px; color: #9fc2be; font-size: 13.5px; line-height: 1.55; }
+.sp-price { display: flex; align-items: baseline; gap: 6px; margin-bottom: 18px; color: #fff; }
+.sp-price small { color: #8fb3af; font-size: 15px; font-weight: 700; }
+.sp-price strong { font: 800 46px/1 Manrope, sans-serif; letter-spacing: -1.5px; }
+.sp-price span { color: #8fb3af; font-size: 14px; }
+.sp-plan ul { flex: 1; margin: 0 0 24px; padding: 0; list-style: none; display: grid; gap: 10px; color: #d3efe9; font-size: 14px; }
+.sp-plan li::before { content: "✓"; margin-right: 10px; color: #5eead4; font-weight: 800; }
+.sp-plan .lp-btn { width: 100%; }
+.sp-notes { max-width: 760px; margin: 34px auto 0; padding: 0 0 0 20px; color: #9fc2be; font-size: 13.5px; line-height: 1.9; }
+.sp-include { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; max-width: 1000px; margin: 0 auto; padding: 0; list-style: none; }
+.sp-include li { padding: 14px 16px; border-radius: 14px; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.04); color: #d3efe9; font-size: 14px; }
+.sp-include li::before { content: "✓"; margin-right: 10px; color: #5eead4; font-weight: 800; }
+@media (max-width: 1000px) {
+  .sp-plan.hot { transform: none; }
+}
+/* ---- pricing offer line ---- */
+.sp-offer { margin: -4px 0 14px; padding: 8px 12px; border: 1px dashed rgba(251,191,36,.55); border-radius: 12px; background: rgba(251,191,36,.1); color: #fde68a; font-size: 13px; }
+.sp-offer b { color: #fbbf24; font-size: 15px; }
+
+/* included / billed-separately */
+.sp-extra-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; max-width: 1000px; margin: 0 auto; }
+.sp-extra-grid .lp-card h3 { margin-bottom: 14px; font-size: 18px; }
+.sp-extra-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.sp-extra-list li b { display: block; color: #fff; font-size: 14px; } .sp-extra-list li span { color: #9fc2be; font-size: 13.5px; line-height: 1.5; }
+
+.sp-calc { display: grid; gap: 12px; max-width: 460px; margin: 0 auto; }
+.sp-calc input { width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid #2c4a4e; background: #0b2427; color: #fff; font: inherit; }
+#spCalcOut p { margin: 4px 0; }

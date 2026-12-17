@@ -1,0 +1,39 @@
+/* QUENDORA app — Colours, fonts, page background */
+:root {
+  --primary: #0f766e;
+  --primary-dark: #0b5e58;
+  --primary-soft: #e7f6f3;
+  --blue: #2563eb;
+  --blue-soft: #eaf1ff;
+  --amber: #d97706;
+  --amber-soft: #fff5df;
+  --purple: #7c3aed;
+  --purple-soft: #f2ebff;
+  --red: #dc2626;
+  --red-soft: #feeeee;
+  --ink: #17222f;
+  --muted: #697786;
+  --line: #e4e9ee;
+  --surface: #ffffff;
+  --background: #f4f7f8;
+  --sidebar: #102a2a;
+  --sidebar-muted: #96aaa8;
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(25, 48, 58, .08);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--background);
+  color: var(--ink);
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 14px;
+}
+
+body.app-locked { overflow: hidden; }
+body.app-locked .app-shell { display: none; }

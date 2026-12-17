@@ -1,0 +1,16 @@
+/* QUENDORA app — Student attendance page */
+.attendance-toolbar { margin-bottom: 15px; padding: 16px 20px; }
+.inline-field { min-width: 170px; }
+.attendance-summary { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin-bottom: 15px; }
+.summary-chip { display: flex; align-items: center; gap: 10px; padding: 13px 15px; border: 1px solid var(--line); border-radius: 12px; background: white; }
+.summary-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--chip-tone); box-shadow: 0 0 0 5px var(--chip-soft); }
+.summary-chip strong { display: block; font-size: 17px; }
+.summary-chip span { color: var(--muted); font-size: 9px; }
+.attendance-options { display: flex; gap: 5px; }
+.attendance-options label { cursor: pointer; }
+.attendance-options input { position: absolute; opacity: 0; pointer-events: none; }
+.attendance-options span { display: inline-flex; min-width: 57px; justify-content: center; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: white; color: var(--muted); font-size: 9px; font-weight: 700; }
+.attendance-options input:checked + span[data-status="Present"] { border-color: #7dd3c7; background: var(--primary-soft); color: var(--primary); }
+.attendance-options input:checked + span[data-status="Absent"] { border-color: #fca5a5; background: var(--red-soft); color: var(--red); }
+.attendance-options input:checked + span[data-status="Late"] { border-color: #f9ca7b; background: var(--amber-soft); color: var(--amber); }
+.attendance-options input:checked + span[data-status="Leave"] { border-color: #a9c2fb; background: var(--blue-soft); color: var(--blue); }

@@ -1,0 +1,3 @@
+/* QUENDORA — Features page (features.html): grouped feature lists. */
+.sp-group { max-width: 1180px; margin: 0 auto 38px; }
+.sp-group > h3 { margin: 0 0 14px; padding-left: 12px; border-left: 4px solid #f59e0b; color: #fff; font: 800 20px Manrope, sans-serif; }

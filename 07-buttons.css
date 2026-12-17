@@ -1,0 +1,11 @@
+/* QUENDORA app — Buttons */
+.button { display: inline-flex; min-height: 41px; align-items: center; justify-content: center; gap: 7px; padding: 9px 16px; border: 1px solid transparent; border-radius: 10px; font-weight: 700; transition: .18s ease; }
+.button:hover { transform: translateY(-1px); }
+.button-primary { background: var(--primary); color: white; box-shadow: 0 7px 15px rgba(15,118,110,.16); }
+.button-primary:hover { background: var(--primary-dark); }
+.button-secondary { border-color: var(--line); background: white; color: var(--ink); }
+.button-light { background: white; color: var(--primary-dark); }
+.button-small { min-height: 35px; padding: 7px 12px; font-size: 12px; }
+.button-danger { border-color: #fecaca; background: var(--red-soft); color: var(--red); }
+.button-row { display: flex; align-items: center; gap: 8px; }
+.text-button { padding: 5px; border: 0; background: none; color: var(--primary); font-weight: 700; }

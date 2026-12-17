@@ -1,0 +1,13 @@
+/* QUENDORA app — Meetings page */
+.section-title { margin: 0; font-family: Manrope, sans-serif; font-size: 19px; }
+.section-description { margin: 4px 0 0; color: var(--muted); font-size: 11px; }
+.meeting-board { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 17px; }
+.meeting-card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: white; box-shadow: 0 5px 20px rgba(28,52,61,.045); }
+.meeting-card-accent { height: 5px; background: var(--meeting-tone, var(--primary)); }
+.meeting-card-body { padding: 21px; }
+.meeting-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.meeting-card h3 { margin: 0; font-family: Manrope, sans-serif; font-size: 15px; }
+.meeting-card p { min-height: 34px; margin: 9px 0 18px; color: var(--muted); font-size: 11px; line-height: 1.55; }
+.meeting-meta { display: grid; gap: 9px; padding-top: 15px; border-top: 1px solid var(--line); color: #4e606b; font-size: 10px; }
+.meeting-meta span { display: flex; align-items: center; gap: 8px; }
+.meeting-card-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 18px; }

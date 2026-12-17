@@ -1,0 +1,17 @@
+/* QUENDORA — About page (about.html): developer card and stats. */
+/* about + contact */
+.sp-about { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(260px, 1fr); gap: 30px; max-width: 1100px; margin: 0 auto; align-items: start; }
+.sp-about-text p { margin: 0 0 16px; color: #b9d6d2; font-size: 16.5px; line-height: 1.75; }
+.sp-dev { padding: 34px 26px; border-radius: 26px; text-align: center; border: 1px solid rgba(255,255,255,.12); background: linear-gradient(165deg, rgba(255,255,255,.09), rgba(255,255,255,.02)); box-shadow: 0 30px 70px rgba(0,0,0,.35); }
+.sp-avatar { display: grid; width: 96px; height: 96px; margin: 0 auto 16px; place-items: center; border-radius: 50%; background: linear-gradient(135deg, #f59e0b, #14b8a6); color: #0b1f24; font: 800 34px Manrope, sans-serif; box-shadow: 0 0 0 6px rgba(255,255,255,.08); }
+.sp-dev h3 { margin: 0; color: #fff; font: 800 24px Manrope, sans-serif; }
+.sp-role { margin: 4px 0 2px; color: #5eead4; font-weight: 700; font-size: 14px; }
+.sp-company { margin: 0 0 18px; color: #9fc2be; font-size: 14px; }
+.sp-dev-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.sp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; max-width: 1000px; margin: 0 auto; }
+.sp-stat { padding: 24px 18px; border-radius: 20px; text-align: center; border: 1px solid rgba(255,255,255,.09); background: rgba(255,255,255,.04); }
+.sp-stat strong { display: block; color: #fff; font: 800 38px Manrope, sans-serif; }
+.sp-stat span { color: #9fc2be; font-size: 13px; }
+@media (max-width: 1000px) {
+  .sp-about { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,16 @@
+/* QUENDORA app — Page area and the welcome banner */
+.content { max-width: 1650px; margin: 0 auto; padding: 26px 30px 45px; }
+.page { display: none; animation: pageIn .22s ease; }
+.page.active { display: block; }
+@keyframes pageIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+
+.welcome-card { position: relative; display: flex; min-height: 200px; align-items: center; overflow: hidden; padding: 30px 38px; border-radius: 20px; background: linear-gradient(115deg, #0f766e, #14968b); color: white; box-shadow: 0 14px 35px rgba(15,118,110,.2); }
+.welcome-card::before { position: absolute; inset: -90px -20px auto auto; width: 320px; height: 320px; border: 52px solid rgba(255,255,255,.06); border-radius: 50%; content: ""; }
+.welcome-card h2 { margin: 7px 0 8px; font-family: Manrope, sans-serif; font-size: 29px; letter-spacing: -.8px; }
+.welcome-card p { max-width: 580px; margin: 0 0 20px; color: #d9fffa; }
+.welcome-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 14px; }
+.eyebrow { color: #b9f4ec; font-size: 10px; font-weight: 800; letter-spacing: 1.4px; }
+.live-clock { padding: 5px 9px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; background: rgba(5,64,60,.2); color: white; font-size: 10px; font-weight: 800; letter-spacing: .5px; }
+.welcome-art { position: absolute; right: 55px; bottom: 16px; width: 240px; height: 165px; }
+.welcome-art svg { position: absolute; inset: 0; width: 100%; fill: rgba(255,255,255,.84); }
+.art-circle { position: absolute; top: 5px; left: 30px; width: 150px; height: 150px; border-radius: 50%; background: rgba(255,255,255,.1); }

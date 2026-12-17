@@ -1,0 +1,36 @@
+/* QUENDORA app — Owner PIN lock screen */
+.login-screen { position: fixed; inset: 0; z-index: 500; display: grid; place-items: center; overflow: hidden; padding: 24px; background: radial-gradient(circle at 75% 15%, rgba(45,212,191,.28), transparent 30%), linear-gradient(145deg, #071f25 0%, #0b5f5a 55%, #15a596 100%); }
+body:not(.app-locked) .login-screen { display: none; }
+.login-grid { position: absolute; inset: 0; opacity: .16; background-image: linear-gradient(rgba(255,255,255,.16) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.16) 1px, transparent 1px); background-size: 42px 42px; transform: perspective(450px) rotateX(58deg) scale(1.6) translateY(18%); animation: gridDrift 13s linear infinite; }
+.login-shape { position: absolute; border: 1px solid rgba(255,255,255,.16); border-radius: 50%; background: rgba(255,255,255,.055); animation: shapePulse 6s ease-in-out infinite alternate; }
+.shape-one { top: -100px; right: -90px; width: 350px; height: 350px; box-shadow: 0 0 0 45px rgba(255,255,255,.025); }
+.shape-two { bottom: -130px; left: -95px; width: 310px; height: 310px; box-shadow: 0 0 0 55px rgba(255,255,255,.022); animation-delay: -2.4s; }
+.login-orb { position: absolute; display: grid; width: 52px; height: 52px; place-items: center; border: 1px solid rgba(255,255,255,.28); border-radius: 17px; background: rgba(255,255,255,.13); color: white; font-weight: 900; box-shadow: 0 14px 35px rgba(0,0,0,.13); backdrop-filter: blur(8px); animation: orbFloat 5s ease-in-out infinite; }
+.orb-one { top: 13%; left: 12%; }
+.orb-two { right: 11%; bottom: 18%; animation-delay: -1.8s; }
+.orb-three { left: 16%; bottom: 12%; animation-delay: -3.1s; }
+.login-card { position: relative; width: min(430px, 100%); padding: 34px; border: 1px solid rgba(255,255,255,.72); border-radius: 25px; background: rgba(255,255,255,.965); box-shadow: 0 32px 90px rgba(0,0,0,.3); animation: loginCardIn .7s cubic-bezier(.2,.8,.2,1) both; }
+.login-card::before { position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(135deg, rgba(255,255,255,.9), transparent 35%); content: ""; pointer-events: none; }
+.login-brand-mark { position: relative; display: grid; width: 58px; height: 58px; place-items: center; border-radius: 17px; background: #2dd4bf; box-shadow: 0 9px 22px rgba(15,118,110,.22); animation: logoFloat 3.5s ease-in-out infinite; }
+.login-brand-mark svg { width: 39px; fill: #0b4440; }
+.login-kicker { display: block; margin-top: 24px; color: var(--primary); font-size: 10px; font-weight: 800; letter-spacing: 1.4px; }
+.login-card h1 { margin: 7px 0; font: 800 27px Manrope, Arial, sans-serif; letter-spacing: -.7px; }
+.login-card > p { margin: 0 0 23px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.login-field { display: flex; flex-direction: column; gap: 7px; margin: 14px 0; }
+.login-field span { color: #4d5e69; font-size: 11px; font-weight: 700; }
+.login-field input { width: 100%; min-height: 48px; padding: 11px 13px; border: 1px solid #d8e1e4; border-radius: 11px; background: #fbfcfd; outline: 0; }
+.login-field input:focus { border-color: var(--primary); background: white; box-shadow: 0 0 0 4px rgba(15,118,110,.1); }
+.login-button { position: relative; display: flex; width: 100%; min-height: 49px; align-items: center; justify-content: center; gap: 10px; overflow: hidden; margin-top: 5px; border: 0; border-radius: 11px; background: linear-gradient(100deg, #0d6f68, #14a391); color: white; font-weight: 800; box-shadow: 0 10px 22px rgba(15,118,110,.22); }
+.login-button::before { position: absolute; top: 0; bottom: 0; left: -45%; width: 35%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.32), transparent); content: ""; transform: skewX(-18deg); animation: buttonShine 3.4s ease-in-out infinite; }
+.login-button b { font-size: 18px; transition: transform .2s; }
+.login-button:hover b { transform: translateX(4px); }
+.login-button:active { transform: translateY(1px); }
+.login-error { min-height: 18px; color: var(--red); font-size: 11px; font-weight: 700; }
+.offline-badge { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 22px; padding-top: 17px; border-top: 1px solid var(--line); color: #58706e; font-size: 10px; font-weight: 700; }
+.offline-badge span { width: 8px; height: 8px; border-radius: 50%; background: #14b8a6; box-shadow: 0 0 0 5px rgba(20,184,166,.1); }
+@keyframes loginCardIn { from { opacity: 0; transform: translateY(28px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes logoFloat { 50% { transform: translateY(-5px) rotate(-2deg); box-shadow: 0 15px 28px rgba(15,118,110,.26); } }
+@keyframes orbFloat { 50% { transform: translateY(-16px) rotate(7deg); } }
+@keyframes shapePulse { to { transform: scale(1.08); opacity: .72; } }
+@keyframes gridDrift { to { background-position: 42px 42px; } }
+@keyframes buttonShine { 0%, 55% { left: -45%; } 85%, 100% { left: 120%; } }

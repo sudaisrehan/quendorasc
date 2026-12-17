@@ -1,0 +1,7 @@
+/* QUENDORA app — Promotions page */
+.promotion-card { margin-bottom: 17px; }
+.promotion-controls { display: flex; align-items: flex-end; gap: 14px; padding: 22px; flex-wrap: wrap; }
+.promotion-group { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; min-width: 300px; }
+.promotion-group span { grid-column: 1/-1; color: var(--muted); font-size: 10px; font-weight: 700; text-transform: uppercase; }
+.promotion-group select { min-height: 42px; padding: 0 10px; border: 1px solid var(--line); border-radius: 9px; background: white; }
+.promotion-arrow { display: grid; width: 41px; height: 41px; place-items: center; border-radius: 50%; background: var(--purple-soft); color: var(--purple); font-size: 19px; }

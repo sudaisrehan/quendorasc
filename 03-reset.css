@@ -1,0 +1,6 @@
+/* QUENDORA app — Form-control reset and app frame */
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid rgba(15, 118, 110, .22); outline-offset: 2px; }
+
+.app-shell { min-height: 100vh; }

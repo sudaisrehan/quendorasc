@@ -1,0 +1,6 @@
+/* QUENDORA — "How it works" step cards (how-it-works.html, services.html). */
+.lp-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; max-width: 1000px; margin: 0 auto; counter-reset: s; }
+.lp-step { position: relative; padding: 26px 22px; border-radius: 20px; border: 1px solid rgba(255,255,255,.09); background: rgba(255,255,255,.04); counter-increment: s; }
+.lp-step::before { content: counter(s); display: grid; width: 40px; height: 40px; margin-bottom: 14px; place-items: center; border-radius: 50%; background: #f59e0b; color: #1a1202; font: 800 18px Manrope, sans-serif; }
+.lp-step h3 { margin: 0 0 6px; color: #fff; font: 800 17px Manrope, sans-serif; }
+.lp-step p { margin: 0; color: #9fc2be; font-size: 14px; line-height: 1.55; }

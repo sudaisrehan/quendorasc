@@ -1,0 +1,43 @@
+/* QUENDORA app — Dashboard "School growth" graphs and the withdrawn-students list */
+.growth-card { margin: 0 0 20px; }
+.growth-card .card-header select { min-height: 38px; padding: 0 12px; border: 1px solid var(--line, #dce4e9); border-radius: 10px; background: #fff; font: inherit; font-size: 13px; }
+.growth-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 0 20px 6px; }
+.growth-kpi { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line, #dce4e9); border-radius: 14px; background: #fbfcfc; min-width: 0; }
+.growth-kpi .gk-icon { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 12px; font-weight: 800; font-size: 17px; }
+.growth-kpi strong { display: block; font-size: 20px; line-height: 1.1; overflow-wrap: anywhere; }
+.growth-kpi b { display: block; margin-top: 3px; font-size: 12px; font-weight: 700; color: #334155; }
+.growth-kpi small { display: block; margin-top: 1px; font-size: 11px; color: var(--muted, #64748b); }
+.growth-kpi.green .gk-icon { background: #e7f6f3; color: #0f766e; }
+.growth-kpi.red .gk-icon { background: #fdecec; color: #dc2626; }
+.growth-kpi.blue .gk-icon { background: #eaf1ff; color: #2563eb; }
+.growth-kpi.amber .gk-icon { background: #fff5df; color: #d97706; }
+.growth-charts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 14px 20px 20px; }
+.growth-chart { min-width: 0; padding: 14px; border: 1px solid var(--line, #dce4e9); border-radius: 14px; background: #fff; }
+.growth-chart-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.growth-chart-head strong { font-size: 14px; }
+.growth-legend { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; color: var(--muted, #64748b); }
+.growth-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; margin-left: 6px; }
+.gl-in { background: #0f766e; } .gl-out { background: #dc2626; } .gl-fee { background: #2563eb; }
+.growth-chart svg { display: block; width: 100%; height: auto; }
+.g-grid { stroke: #e5ebef; stroke-width: 1; }
+.g-tick, .g-label { fill: #64748b; font-size: 11px; }
+.g-val { fill: #334155; font-size: 11px; font-weight: 700; }
+.g-bar.in { fill: #0f766e; } .g-bar.out { fill: #dc2626; }
+.g-bar { transform-box: fill-box; transform-origin: bottom; animation: g-rise .6s ease both; }
+.g-area { fill: rgba(37, 99, 235, .12); }
+.g-line { fill: none; stroke: #2563eb; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.g-dot { fill: #fff; stroke: #2563eb; stroke-width: 2.5; }
+@keyframes g-rise { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .g-bar { animation: none; } }
+@media (max-width: 1100px) { .growth-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .growth-charts { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .growth-kpis { grid-template-columns: 1fr; padding: 0 14px 6px; } .growth-charts { padding: 12px 14px 16px; } }
+.withdrawn-card { margin-top: 18px; }
+
+/* Period picker: presets (1 / 2 / 3 / 6 months, 1 year) or a manual From – To range */
+.growth-range { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; }
+.growth-custom { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.growth-custom[hidden] { display: none; }
+.growth-custom label { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: var(--muted, #64748b); }
+.growth-custom input[type=date] { min-height: 38px; padding: 0 10px; border: 1px solid var(--line, #dce4e9); border-radius: 10px; background: #fff; font: inherit; font-size: 13px; color: inherit; }
+.growth-period { margin: 12px 22px 2px; font-size: 12px; color: var(--muted, #64748b); }
+@media (max-width: 640px) { .growth-range { justify-content: flex-start; width: 100%; } .growth-custom { width: 100%; } .growth-custom label { flex: 1; } .growth-custom input[type=date] { flex: 1; min-width: 0; } }

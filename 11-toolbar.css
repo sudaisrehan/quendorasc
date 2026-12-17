@@ -1,0 +1,5 @@
+/* QUENDORA app — Search / filter toolbars */
+.section-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 17px; }
+.filter-row { display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap; }
+.filter-row select, .section-toolbar select, .month-filter { min-width: 145px; height: 42px; padding: 0 11px; border: 1px solid var(--line); border-radius: 10px; background: white; color: var(--ink); }
+.table-title { min-height: 72px; }

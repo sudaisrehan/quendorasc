@@ -1,0 +1,35 @@
+/* QUENDORA app — Admission form and help card */
+.form-layout { display: grid; grid-template-columns: minmax(0, 1fr) 290px; align-items: start; gap: 18px; }
+.form-card { overflow: hidden; }
+.form-card > .form-grid, .form-card > .form-section-title { margin-inline: 24px; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.form-grid.single { grid-template-columns: 1fr; padding: 22px; }
+.field { display: flex; flex-direction: column; gap: 7px; }
+.field > span { color: #4d5e69; font-size: 11px; font-weight: 700; }
+.field input, .field select, .field textarea { width: 100%; min-height: 42px; padding: 10px 12px; border: 1px solid #dce3e7; border-radius: 9px; background: white; color: var(--ink); outline: 0; transition: .15s; }
+.field textarea { resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(15,118,110,.09); }
+.field-wide { grid-column: span 2; }
+.field-full { grid-column: 1 / -1; }
+.form-section-title { display: flex; align-items: center; gap: 11px; margin-top: 24px; margin-bottom: 15px; padding-top: 22px; border-top: 1px solid var(--line); }
+.form-section-title:first-of-type { margin-top: 0; border-top: 0; }
+.form-section-title > span { display: grid; width: 29px; height: 29px; place-items: center; border-radius: 9px; background: var(--primary-soft); color: var(--primary); font-size: 11px; font-weight: 800; }
+.form-section-title strong, .form-section-title small { display: block; }
+.form-section-title small { margin-top: 2px; color: var(--muted); font-size: 9px; }
+.form-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 26px; padding: 18px 24px; border-top: 1px solid var(--line); background: #fbfcfc; }
+.step-badge { padding: 6px 10px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); font-size: 9px; font-weight: 800; text-transform: uppercase; }
+.amber-badge { background: var(--amber-soft); color: var(--amber); }
+.purple-badge { background: var(--purple-soft); color: var(--purple); }
+.side-help-card { padding: 25px; }
+.help-icon { display: grid; width: 50px; height: 50px; place-items: center; border-radius: 15px; background: var(--primary-soft); color: var(--primary); font-size: 23px; font-weight: 800; }
+.side-help-card h3 { margin: 18px 0 8px; font-family: Manrope, sans-serif; }
+.side-help-card > p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.check-list { margin: 20px 0; padding: 0; list-style: none; }
+.check-list li { position: relative; margin: 11px 0; padding-left: 22px; color: #4d5e69; font-size: 11px; }
+.check-list li::before { position: absolute; left: 0; color: var(--primary); content: "✓"; font-weight: 800; }
+.info-box { display: grid; gap: 5px; margin-top: 20px; padding: 14px; border-radius: 11px; background: #f5f8f8; }
+.info-box strong { margin-bottom: 3px; font-size: 11px; }
+.info-box span { color: var(--muted); font-size: 10px; }
+.auto-roll-note { display: flex; min-height: 64px; align-items: center; justify-content: space-between; gap: 16px; padding: 13px 15px; border: 1px dashed #a8d8d0; border-radius: 10px; background: var(--primary-soft); }
+.auto-roll-note span { color: var(--primary); font-size: 10px; font-weight: 800; text-transform: uppercase; }
+.auto-roll-note strong { font-size: 11px; text-align: right; }

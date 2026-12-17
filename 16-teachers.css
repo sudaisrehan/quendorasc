@@ -1,0 +1,12 @@
+/* QUENDORA app — Teachers page */
+.teacher-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.teacher-card { position: relative; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: white; box-shadow: 0 5px 20px rgba(28,52,61,.045); }
+.teacher-top { display: flex; align-items: center; gap: 13px; }
+.teacher-avatar { display: grid; width: 52px; height: 52px; place-items: center; border-radius: 15px; background: var(--primary-soft); color: var(--primary); font-size: 15px; font-weight: 800; }
+.teacher-top h3 { margin: 0; font-family: Manrope, sans-serif; font-size: 15px; }
+.teacher-top p { margin: 4px 0 0; color: var(--primary); font-size: 10px; font-weight: 700; }
+.teacher-actions { position: absolute; top: 18px; right: 18px; display: flex; gap: 4px; }
+.teacher-details { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; margin-top: 20px; padding-top: 17px; border-top: 1px solid var(--line); }
+.teacher-details span, .teacher-details strong { display: block; }
+.teacher-details span { color: var(--muted); font-size: 9px; }
+.teacher-details strong { margin-top: 4px; overflow: hidden; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }

@@ -1,0 +1,18 @@
+/* QUENDORA — Base look of every public page (dark background, fonts, page frame). */
+/* ---------- landing ---------- */
+.landing { --t: #0f766e; --td: #0b4f4a; --ink: #0b1f24; position: fixed; inset: 0; z-index: 50; overflow-y: auto; overflow-x: hidden; background: #071a1d; color: #e8f6f4; font-family: Inter, system-ui, sans-serif; scroll-behavior: smooth; }
+.landing * { box-sizing: border-box; }
+.landing button { font-family: inherit; cursor: pointer; }
+.landing > section, .landing > footer { position: relative; z-index: 2; }
+@media (prefers-reduced-motion: reduce) {
+  .landing *, .landing *::before, .landing *::after { animation: none !important; transition: none !important; }
+}
+/* QUENDORA public website — extra styles for the multi-page site (loaded after landing.css). */
+#siteHeader, #siteFooter { display: contents; }
+/* keeps the sticky header sticking inside the scrolling .landing box */
+.landing { scroll-behavior: smooth; }
+.site-page { background: radial-gradient(1200px 600px at 80% -10%, rgba(20,184,166,.16), transparent 60%), radial-gradient(900px 500px at -10% 30%, rgba(245,158,11,.08), transparent 60%), #071a1d; }
+.sp-main { position: relative; z-index: 2; }
+@media (prefers-reduced-motion: reduce) {
+  .landing { scroll-behavior: auto; }
+}

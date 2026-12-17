@@ -1,0 +1,5 @@
+/* QUENDORA app — Fees & dues page */
+.split-grid { display: grid; grid-template-columns: 360px minmax(0,1fr); align-items: start; gap: 18px; }
+.selected-student-info { padding: 14px; border: 1px dashed #bfd5d2; border-radius: 10px; background: #f6fbfa; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.selected-student-info strong { color: var(--ink); }
+.receipt-history-card { margin-top: 18px; }
